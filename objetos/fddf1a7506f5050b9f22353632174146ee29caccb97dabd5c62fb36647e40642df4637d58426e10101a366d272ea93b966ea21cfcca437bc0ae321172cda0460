@@ -1,0 +1,15 @@
+ABYSSAL SOULS   /   Como atualizar no Windows
+
+Feche o jogo e o launcher. Abra o instalador do Abyssal Souls, selecione
+a pasta da sua instância e aguarde a verificação do canal. Se houver uma
+versão nova, clique em Atualizar e confirme. Abra o launcher quando a
+instalação terminar.
+
+Se você recebeu o instalador antes da integração com o GitHub, abra
+Atualizações, cole o endereço abaixo e clique em Conferir e salvar.
+
+https://raw.githubusercontent.com/gasth09/abyssal-souls-updates/main/canal.as
+
+A consulta ocorre quando você abre o instalador. Se o canal estiver
+indisponível, tente novamente mais tarde. O instalador confere a assinatura
+do catálogo e a integridade dos arquivos antes de aplicá-los.

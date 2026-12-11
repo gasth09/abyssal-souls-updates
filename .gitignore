@@ -1,0 +1,8 @@
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/canal.as
+!/canal.txt
+!/objetos/
+!/objetos/*
