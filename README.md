@@ -1,17 +1,19 @@
 # Abyssal Souls · Atualizações
 
-Canal do **instalador para Windows** do Abyssal Souls, para Minecraft Java 1.21.1 e NeoForge 21.1.268.
+**[Baixar o instalador mais recente para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/latest)**
 
-Feche o jogo e o launcher, abra o instalador e aguarde a consulta. Se houver uma nova versão, selecione a instância correta e clique em **Atualizar**.
+Minecraft Java 1.21.1 · NeoForge 21.1.268 · Java 21
 
-### Já tinha o instalador?
+## Primeira atualização pelo novo canal
 
-Em **Atualizações**, cole o endereço abaixo e clique em **Conferir e salvar** uma vez.
+Baixe o instalador publicado no GitHub a partir da versão **0.7.0 — Above the Abyss**, mesmo que já tenha recebido uma cópia anterior da 0.7.0. A assinatura do canal mudou. Os instaladores anteriores permanecem no canal legado.
 
-```text
-https://raw.githubusercontent.com/gasth09/abyssal-souls-updates/main/canal.as
-```
+1. Feche o Minecraft e o launcher.
+2. Abra o novo instalador e escolha a instância do Abyssal Souls.
+3. Clique em **Atualizar**. Para começar do zero, escolha uma pasta exclusiva e clique em **Instalar**.
 
-O instalador verifica a assinatura do catálogo e o SHA-512 de cada arquivo baixado. Os arquivos da versão base já vêm no instalador distribuído pela equipe. O ZIP de código do GitHub contém apenas os dados do canal.
+O instalador já inclui o cliente completo. Para buscar as próximas versões, abra esse mesmo arquivo com o canal oficial ativado. Se você desativou a consulta, entre em **Atualizações**, escolha **Canal oficial** e confirme. O instalador verifica a assinatura do catálogo e o SHA-512 dos arquivos.
 
-[Guia de atualização em texto](objetos/fddf1a7506f5050b9f22353632174146ee29caccb97dabd5c62fb36647e40642df4637d58426e10101a366d272ea93b966ea21cfcca437bc0ae321172cda0460) · [Endereço do canal](canal.txt)
+[Canal oficial](estavel/canal.txt) · [Histórico de versões](https://github.com/gasth09/abyssal-souls-updates/releases)
+
+O ZIP de código deste repositório contém dados do atualizador. Para jogar, baixe o arquivo EXE na página da versão.
