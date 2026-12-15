@@ -1,0 +1,62 @@
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Width="944" Height="736" Background="#040C14" TextElement.Foreground="#E8F8FF" TextElement.FontFamily="Segoe UI" TextOptions.TextFormattingMode="Ideal">
+<Grid.Resources>
+ <LinearGradientBrush x:Key="Ice" StartPoint="0,0" EndPoint="1,0.4"><GradientStop Color="#54E7F7" Offset="0"/><GradientStop Color="#BEF9FF" Offset="0.53"/><GradientStop Color="#9CD3FF" Offset=".87"/><GradientStop Color="#FFB7DB" Offset="1"/></LinearGradientBrush>
+ <Style TargetType="Button">
+  <Setter Property="Background" Value="#0B2130"/><Setter Property="Foreground" Value="#DDF7FF"/><Setter Property="BorderBrush" Value="#346478"/><Setter Property="BorderThickness" Value="1"/><Setter Property="Padding" Value="14,7"/><Setter Property="Cursor" Value="Hand"/><Setter Property="FontSize" Value="14"/><Setter Property="FontWeight" Value="SemiBold"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+   <Border x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="5" Padding="{TemplateBinding Padding}">
+    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+   </Border>
+   <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Chrome" Property="BorderBrush" Value="#85F6FF"/><Setter TargetName="Chrome" Property="Opacity" Value="0.82"/></Trigger>
+   <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Chrome" Property="BorderBrush" Value="#FF89CD"/></Trigger>
+   <Trigger Property="IsPressed" Value="True"><Setter TargetName="Chrome" Property="Opacity" Value="0.62"/></Trigger>
+   <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Chrome" Property="Opacity" Value="0.42"/></Trigger></ControlTemplate.Triggers>
+  </ControlTemplate></Setter.Value></Setter>
+ </Style>
+ <Style TargetType="TextBox"><Setter Property="Background" Value="#071622"/><Setter Property="BorderBrush" Value="#26435A"/><Setter Property="Foreground" Value="#CEE5F3"/><Setter Property="FontSize" Value="14"/><Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="Padding" Value="11,4"/><Setter Property="CaretBrush" Value="#8CEAFE"/></Style>
+ <Style TargetType="ComboBoxItem"><Setter Property="FontSize" Value="15"/><Setter Property="Foreground" Value="#E6F5FF"/><Setter Property="Padding" Value="13,9"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBoxItem"><Border x:Name="Row" Background="#0B1C2B" Padding="{TemplateBinding Padding}"><ContentPresenter/></Border><ControlTemplate.Triggers><Trigger Property="IsHighlighted" Value="True"><Setter TargetName="Row" Property="Background" Value="#17475C"/></Trigger><Trigger Property="IsSelected" Value="True"><Setter TargetName="Row" Property="Background" Value="#175968"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style>
+ <Style TargetType="ComboBox">
+  <Setter Property="Foreground" Value="#EDFAFF"/><Setter Property="FontSize" Value="15"/><Setter Property="MaxDropDownHeight" Value="226"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBox">
+   <Grid><ToggleButton Focusable="False" Cursor="Hand" IsChecked="{Binding IsDropDownOpen,RelativeSource={RelativeSource TemplatedParent},Mode=TwoWay}">
+    <ToggleButton.Template><ControlTemplate TargetType="ToggleButton"><Border x:Name="Frame" Background="#0A1D2B" BorderBrush="#3A6176" CornerRadius="4" BorderThickness="1"><Path Data="M 0,0 L 6,6 L 12,0" StrokeThickness="1.8" Stroke="#8FE8FC" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,18,0"/></Border><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Frame" Property="BorderBrush" Value="#71DCE9"/></Trigger></ControlTemplate.Triggers></ControlTemplate></ToggleButton.Template></ToggleButton>
+    <ContentPresenter Margin="14,0,44,0" VerticalAlignment="Center" IsHitTestVisible="False" Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"/>
+    <Popup x:Name="PART_Popup" Placement="Bottom" IsOpen="{TemplateBinding IsDropDownOpen}" AllowsTransparency="True" Focusable="False"><Border Background="#0B1C2B" BorderBrush="#4F92A9" BorderThickness="1" MinWidth="{Binding ActualWidth,RelativeSource={RelativeSource TemplatedParent}}" MaxHeight="230"><ScrollViewer VerticalScrollBarVisibility="Auto"><ItemsPresenter/></ScrollViewer></Border></Popup>
+   </Grid></ControlTemplate></Setter.Value></Setter>
+ </Style>
+</Grid.Resources>
+<Image Name="Veil" Stretch="Fill" Height="450" VerticalAlignment="Bottom" Opacity=".47"/>
+<Image Name="Banner" Stretch="UniformToFill" VerticalAlignment="Top" Height="315"/>
+<Rectangle Height="98" VerticalAlignment="Top" Margin="0,238,0,0"><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#00040C14" Offset="0"/><GradientStop Color="#21040C14" Offset=".62"/><GradientStop Color="#FF040C14" Offset=".85"/></LinearGradientBrush></Rectangle.Fill></Rectangle>
+<Grid Name="Backdrop" IsHitTestVisible="False" ClipToBounds="True"/>
+<Border Name="Grip" Height="55" VerticalAlignment="Top" Background="Transparent"/>
+<StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="23,19,0,0" IsHitTestVisible="False">
+ <Path Data="M 8,0 Q 8,8 16,8 Q 8,8 8,16 Q 8,8 0,8 Q 8,8 8,0" Fill="#A6F3FA"/><TextBlock Text="  A B Y S S A L    /    0.9.0" FontSize="11" FontWeight="SemiBold" Foreground="#BCDEEA"/></StackPanel>
+<StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,12,14,0">
+<Button Name="Motion" Width="37" Height="32" Background="#AA06121B" BorderBrush="Transparent" Padding="0" ToolTip="Ligar ou desligar glifos do instalador" Content="✦" FontSize="19" Foreground="#8CEEFA"/>
+<Button Name="Minimize" Width="37" Height="32" Background="#AA06121B" BorderBrush="Transparent" Padding="0" Content="—" ToolTip="Minimizar"/>
+<Button Name="Close" Width="37" Height="32" Background="#AA06121B" BorderBrush="Transparent" Padding="0" Content="×" FontSize="21" ToolTip="Fechar"/></StackPanel>
+<Border Margin="46,315,46,28" Padding="28,19,28,18" BorderBrush="#244050" BorderThickness="1" Background="#F506111C" CornerRadius="10">
+<Grid>
+ <Grid.RowDefinitions><RowDefinition Height="45"/><RowDefinition Height="28"/><RowDefinition Height="43"/><RowDefinition Height="29"/><RowDefinition Height="42"/><RowDefinition Height="42"/><RowDefinition Height="25"/><RowDefinition Height="15"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+ <TextBlock Name="Title" FontWeight="SemiBold" FontSize="25" Text="Instalar o modpack"/>
+ <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,-8,0,0">
+  <TextBlock Text="Minecraft 1.21.1" Foreground="#BDD8E7" FontSize="13"/><TextBlock Text="    /    " Foreground="#54748D"/><TextBlock Text="NeoForge 21.1.268" Foreground="#BDD8E7" FontSize="13"/><TextBlock Text="    /    " Foreground="#54748D"/><TextBlock Name="Java" Text="Java 21" Foreground="#82E7DD" FontSize="13" Cursor="Hand"/>
+ </StackPanel>
+ <TextBlock Grid.Row="1" Text="Launcher e instância" FontSize="14" Foreground="#AAC5D7"/>
+ <TextBlock Grid.Row="1" Name="Count" Text="181 mods" HorizontalAlignment="Right" Foreground="#83B6C8" FontSize="13"/>
+ <ComboBox Name="Options" Grid.Row="2"/>
+ <TextBlock Grid.Row="3" Text="Pasta do jogo" FontSize="14" Foreground="#AAC5D7" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+ <Grid Grid.Row="4"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="12"/><ColumnDefinition Width="120"/></Grid.ColumnDefinitions>
+ <TextBox Name="Dest" IsReadOnly="True" IsReadOnlyCaretVisible="True" BorderThickness="1" VerticalScrollBarVisibility="Hidden"/>
+ <Button Name="Browse" Grid.Column="2" Content="Escolher…"/></Grid>
+ <TextBlock Grid.Row="5" Name="Hint" Foreground="#A3C8D9" FontSize="13" VerticalAlignment="Center" TextWrapping="Wrap"/>
+ <TextBlock Name="Status" Grid.Row="6" Foreground="#CBEAF5" FontSize="13.5" TextTrimming="CharacterEllipsis" Margin="0,0,60,0"/>
+ <TextBlock Name="Pct" Grid.Row="6" Foreground="#A5F6FF" FontSize="13" HorizontalAlignment="Right"/>
+ <Border Grid.Row="7" VerticalAlignment="Top" Height="4" Background="#193442" CornerRadius="2"><Border HorizontalAlignment="Left" Name="Bar" Width="0" Background="{StaticResource Ice}" CornerRadius="2"/></Border>
+ <Grid Grid.Row="8" VerticalAlignment="Center" Height="47">
+  <StackPanel Orientation="Horizontal"><Button Name="Update" Content="Atualizações" Margin="0,0,10,0" Background="#081724" BorderBrush="#28495A"/><Button Name="Repair" Content="Reparar" Margin="0,0,10,0"/><Button Name="Folder" Content="Abrir pasta" Background="Transparent" BorderBrush="Transparent" Foreground="#9CC8DB"/></StackPanel>
+  <Button Name="Start" HorizontalAlignment="Right" Width="230" FontSize="16" Background="{StaticResource Ice}" BorderBrush="#97E9F2" Foreground="#031824" Content="Instalar   →"/>
+ </Grid>
+</Grid></Border>
+<Border BorderBrush="#2D4C5F" BorderThickness="1" IsHitTestVisible="False"/>
+</Grid>

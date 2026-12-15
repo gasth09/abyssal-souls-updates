@@ -1,0 +1,75 @@
+ABYSSAL SOULS 0.9.0 — Testes e limites
+
+SERVIDOR COMPLETO
+Inicialização isolada Windows, Java 21 / Minecraft 1.21.1 / NeoForge 21.1.268.
+O teste final com 156 arquivos JAR chegou a Done, respondeu ao protocolo
+TCP do Minecraft, iniciou o Voice Chat e salvou o mundo com código 0.
+A auditoria de Gênesis encontrou 17 capítulos, 140 missões, 140 textos,
+140 tarefas, 140 recompensas e 130 dependências, com zero erros.
+A média de tick sem jogadores no ensaio final foi 20,5 ms, sob carga local.
+Não mede servidor cheio ou o desempenho da LuraHosting.
+
+CONFIGURAÇÃO
+O God Wand reteve terrainDamage=false, pvp=false e damageMultiplier=0.45
+depois da inicialização. O mod de ajustes de raridade carregou junto do
+Book of Dragons. A frequência populacional foi configurada por datapack.
+Não houve medição estatística da frequência real de dragões em exploração.
+Distant Horizons tem uma thread, LOD 64, limites de rede e metade do tempo
+de processamento. O arquivo do servidor foi mantido igual no cliente
+para fornecer a mesma base e reduzir consumo no singleplayer.
+As configurações podem ser ajustadas depois para o hardware de cada jogador.
+
+CLIENTE
+Uma primeira execução identificou YACL 3.6.6 embutida em Fragmentum,
+incompatível com o mínimo 3.8.2 do planador Reliable Gliders. A distribuição
+inclui YACL 3.8.2 para resolver a seleção da biblioteca.
+As execuções seguintes passaram a pré-carga, inicializaram Iris e
+entraram no carregamento do mundo. A execução completa de teste não
+concluiu o carregamento de receitas do JEI em dez minutos nesta máquina.
+O teste foi encerrado ao atingir seu limite. Não é validação fim a fim
+do cliente completo e não foi tratado como sucesso.
+O aviso de shader de MekaSuit já existia na 0.8.0. O Veil também pulou
+a compilação de um shader fauna_cubes do FAUNA Engine. O teste isolado
+de renderização está descrito ao fim deste documento.
+Não foi incluído nem validado um shader pack externo. Iris inicia com
+shaders desligados. Não houve teste de voo prolongado com shaders.
+Reimagined Intro foi configurado para abertura, 720p, 30 FPS, loop no
+menu e botão extra desativados. Não houve validação visual de todos os
+menus personalizados no pack completo. Se necessário, use enableIntro=false.
+A renderização do Weather Glass em todos os vidros de outros mods,
+o som de cada bloco no Cool Rain e cada habilidade God Wand não foram
+testados individualmente. O Cool Rain utilizado é o port NeoForge Reforged.
+Clapping Cat é a versão de cliente do autor, sem necessidade no dedicado.
+
+ENTREGA
+Os ZIPs têm CRC verificado, sem nomes duplicados. O servidor tem sete JARs
+adicionais, seis projetos/dependências e o mod local de ajustes, total 156.
+O cliente público tem 181 JARs. O MCP de administrador não está no ZIP
+público. A versão anterior da administração pode mantê-lo instalado.
+As 140 missões da 0.8.0 continuam no pacote sem troca de identificadores.
+Os deltas não incluem mundo, favoritos, opções ou credenciais.
+Não houve acesso ou alteração ao painel da LuraHosting.
+Esta edição é distribuída em ZIP no Release v0.9.0 do GitHub.
+O canal do instalador Lite anterior segue na 0.8.0. O novo instalador v2
+usa um catálogo assinado separado para a 0.9.0 e arquivos dos Releases.
+A introdução contém um JAR maior que 100 MiB, distribuído como anexo do
+Release pelo novo instalador v2. Nenhum instalador antigo foi sobrescrito.
+
+PENDENTE/INCOMPATÍVEL
+Saint’s Dragons oficial não possui arquivo NeoForge 1.21.1 nos metadados
+consultados. O port não oficial indicado foi retirado da página original.
+Não foi usado arquivo 1.20.1 ou outro port sem fonte ativa. Não há uma
+configuração deste mod no pacote.
+
+TESTE ISOLADO DE COMPATIBILIDADE GRÁFICA
+Uma instância com 35 JARs, incluindo os novos mods, Create, Aeronautics,
+Sable, Sodium, Iris, Veil e a interface Abyssal, entrou em minecraft:overworld
+em aproximadamente 107 segundos e encerrou salvando o mundo, código 0.
+A consulta ao jogador confirmou coordenadas e dimensão. A captura mostra
+a tela de morte do mundo de teste vazio; não comprova a aparência dos
+dragões, dos vidros ou a qualidade dos LODs. Isso confirma a carga conjunta
+e a entrada no mundo nessa seleção, não substitui o teste completo que
+não terminou. O ensaio usou 3 GB e o DH alertou sobre memória abaixo de
+4 GB e o coletor G1. Recomenda-se pelo menos 6 GB para iniciar o pack
+completo; o consumo real depende do computador e das configurações.
+Não foram medidos FPS ou estabilidade em sessões longas com jogadores.

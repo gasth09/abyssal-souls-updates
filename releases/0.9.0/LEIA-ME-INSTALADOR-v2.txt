@@ -1,0 +1,49 @@
+ABYSSAL SOULS — INSTALADOR LITE v2 / MODPACK 0.9.0
+
+1. Feche o Minecraft e o launcher.
+2. Abra Abyssal-Souls-Installer-Lite-v2.exe e escolha a instância ou pasta.
+3. Clique em Baixar e instalar ou Baixar e atualizar.
+4. Ao terminar, use Concluído ou Jogar.
+
+O instalador detecta Java 21 de 64 bits. Se faltar, baixa o Eclipse
+Temurin oficial, verifica o SHA-256 e extrai na pasta do Abyssal Souls
+em AppData/Local, sem administrador nem alteração do Java de outros apps.
+O download do NeoForge 21.1.268 também é verificado por SHA-512.
+
+PRISM
+O perfil recebe Minecraft 1.21.1, NeoForge 21.1.268 e o caminho do Java.
+Jogar abre o Prism na instância selecionada. No primeiro início, o Prism
+pode concluir bibliotecas e assets. Ele também pode pedir login da conta.
+O instalador não solicita nem armazena senha ou token de Minecraft.
+RAM e nome de instâncias existentes são preservados. Instâncias novas
+recebem limite de 6 GB; ajuste conforme a memória do computador.
+
+OUTROS LAUNCHERS
+O instalador executa o NeoForge e prepara o perfil no layout padrão
+versions/libraries. Use uma pasta exclusiva compatível com esse layout.
+Jogar abre o launcher escolhido; selecione o perfil Abyssal Souls ou
+NeoForge 21.1.268. Launchers com formatos próprios podem exigir importar
+ou configurar o perfil. Não há início direto universal para todo launcher.
+No oficial, abra o launcher uma vez antes de usar o instalador.
+
+ATUALIZAÇÕES
+Este executável usa canal-v2/canal.as, com assinatura e hashes verificados.
+A 0.9.0 assinada também está embutida como referência, sem os mods.
+O instalador continua pequeno; Java, NeoForge e mods são baixados à parte.
+Instaladores Lite antigos continuam no canal 0.8.0; baixe este v2.
+Arquivos do jogador são preservados. Configurações de equilíbrio e de
+compatibilidade do pack são atualizadas com backup em .abyssal/backup.
+
+LIMITES DO TESTE
+Download e extração de Java ausente, reutilização de Java existente,
+assinatura inválida, cancelamento, atualização 0.8.0 para 0.9.0,
+repetição sem novos downloads e restauração após falha foram testados.
+NeoForge foi instalado em uma pasta limpa com perfil e bibliotecas.
+O comando de Jogar foi conferido para a instância certa; não foi
+realizado login nem validada uma sessão completa iniciada por esse botão.
+O cliente completo 0.9.0 não concluiu o JEI em dez minutos no ensaio.
+O servidor completo e a entrada no mundo de uma seleção de 35 mods
+passaram. Shaders externos e o host real não foram testados.
+
+Download oficial
+https://github.com/gasth09/abyssal-souls-updates/releases/tag/v0.9.0

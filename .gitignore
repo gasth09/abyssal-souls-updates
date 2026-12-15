@@ -11,3 +11,13 @@
 !/estavel/canal.txt
 !/estavel/objetos/
 !/estavel/objetos/*
+
+!/installer/
+!/installer/**
+/installer/*.exe
+/installer/preview*.png
+!/canal-v2/
+!/canal-v2/canal.as
+!/canal-v2/README.md
+!/releases/
+!/releases/**

@@ -1,0 +1,9 @@
+{
+  "javaVersion": "jdk-21.0.13.1+2",
+  "javaUrl": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+  "javaSize": 49108427,
+  "javaSha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
+  "neoUrl": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
+  "neoSize": 6992416,
+  "neoSha512": "7533e60fcef0bfcd0089b82a1adf2ddfeb6a27a39723392441fe6d162a82ac9ac02ec4446790076a9a299fbad90737702bda47f5b87772c7a9a8aeaaae12424d"
+}
