@@ -1,4 +1,4 @@
-using System.Reflection;
+﻿using System.Reflection;
 using System.Runtime.CompilerServices;
 
-[assembly: AssemblyVersion("0.9.0.2")]
+[assembly: AssemblyVersion("0.10.0.0")]

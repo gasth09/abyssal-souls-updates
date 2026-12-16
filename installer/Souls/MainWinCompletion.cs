@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
@@ -31,6 +31,14 @@ namespace Souls
             launch.Style = (Style)grid.Resources[typeof(Button)];
             finish.Click += delegate { done(); };
             launch.Click += delegate { play(); };
+            var low = new Button { Content = "Ativar modo leve", Width = 190, Height = 43, Margin = new Thickness(0,0,12,0), FontSize = 15,
+                ToolTip = "6 chunks, 60 FPS, menos partículas e sombras. Mantém teclas e salva cópia das opções." };
+            low.Style = finish.Style;
+            low.Click += delegate {
+                try { LowSpec.Apply(target.Path); low.Content = "Modo leve ativo"; low.IsEnabled = false; }
+                catch(Exception ex) { MessageBox.Show(ex.Message, "Modo leve"); }
+            };
+            row.Children.Add(low);
             row.Children.Add(finish); row.Children.Add(launch);
             return panel;
         }

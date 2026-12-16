@@ -1,5 +1,3 @@
-# Canal do instalador v2
+# Canal v2 • 0.10.0
 
-Catálogo assinado para o Installer-Lite-v2. A 0.9.0 tem validação parcial do cliente e está identificada como prévia no Release. O canal anterior `estavel` permanece na 0.8.0 para os instaladores antigos.
-
-Os arquivos novos são anexos do Release; arquivos da base são reaproveitados dos endereços anteriores. As URLs e os hashes fazem parte do conteúdo assinado.
+Catálogo assinado do instalador Lite v2 e TL. O instalador 0.10.0 oferece um perfil gráfico opcional. As versões anteriores do v2 preservam as configurações existentes. O canal legado permanece na 0.8.0.
