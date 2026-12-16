@@ -19,14 +19,14 @@ namespace Souls
             panel.Children.Add(stack);
             stack.Children.Add(new TextBlock { Text = "Modpack instalado com êxito", FontSize = 27, FontWeight = FontWeights.SemiBold, Foreground = Brushes.LightCyan });
             stack.Children.Add(new TextBlock { Text = "Abyssal Souls " + latest.version + "  ·  Java 21  ·  NeoForge 21.1.268", FontSize = 14, Foreground = Brushes.LightBlue, Margin = new Thickness(0,9,0,12) });
-            stack.Children.Add(new TextBlock { Text = target.Mode == "prism"
+            stack.Children.Add(new TextBlock { Text = target.Mode=="tl" ? "Abra o TLauncher, atualize a lista e escolha "+Path.GetFileName(target.Path)+". Confira se o diretório do jogo é o da versão." : target.Mode == "prism"
                 ? "Clique em Jogar para abrir esta instância no Prism. No primeiro início, o launcher pode concluir downloads e pedir sua conta."
                 : "Java, NeoForge e modpack preparados. Jogar abre seu launcher; selecione o perfil Abyssal Souls / NeoForge 21.1.268.",
                 TextWrapping = TextWrapping.Wrap, Foreground = Brushes.LightSteelBlue, FontSize = 14 });
             var row = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0,22,0,0) };
             stack.Children.Add(row);
             var finish = new Button { Content = "Concluído", Width = 135, Height = 43, Margin = new Thickness(0,0,12,0), FontSize = 15 };
-            var launch = new Button { Content = "Jogar  →", Width = 155, Height = 43, FontSize = 16, Background = Brushes.PaleTurquoise, Foreground = Brushes.Black };
+            var launch = new Button { Content = target.Mode=="tl" ? "Abrir TLauncher" : "Jogar  →", Width = 155, Height = 43, FontSize = 16, Background = Brushes.PaleTurquoise, Foreground = Brushes.Black };
             finish.Style = (Style)grid.Resources[typeof(Button)];
             launch.Style = (Style)grid.Resources[typeof(Button)];
             finish.Click += delegate { done(); };
@@ -54,7 +54,7 @@ namespace Souls
             string data = target.Mode == "prism" ? Path.GetDirectoryName(Path.GetDirectoryName(instanceRoot)) : "";
             if (!File.Exists(executable))
             {
-                string[] candidates = target.Mode == "prism" ? new[] {
+                string[] candidates = target.Mode=="tl" ? new[]{ TL.Exe(TL.Root(target.Path)) } : target.Mode == "prism" ? new[] {
                     Path.Combine(Store.Local,"Programs","PrismLauncher","prismlauncher.exe"),
                     Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles),"PrismLauncher","prismlauncher.exe"),
                     Path.Combine(data,"prismlauncher.exe")
@@ -67,7 +67,7 @@ namespace Souls
             if (!File.Exists(executable) && target.Mode == "official") { Process.Start("minecraft://"); return true; }
             if (!File.Exists(executable))
             {
-                var chooser = new Microsoft.Win32.OpenFileDialog { Title = target.Mode == "prism" ? "Selecione prismlauncher.exe" : "Selecione o executável do seu launcher", Filter = "Launcher|*.exe" };
+                var chooser = new Microsoft.Win32.OpenFileDialog { Title = target.Mode=="tl" ? "Selecione TLauncher.exe" : target.Mode == "prism" ? "Selecione prismlauncher.exe" : "Selecione o executável do seu launcher", Filter = "Launcher|*.exe" };
                 if (chooser.ShowDialog(this) != true) return false;
                 executable = chooser.FileName;
             }

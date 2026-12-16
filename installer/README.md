@@ -13,3 +13,9 @@ Java: Eclipse Temurin 21 x64 oficial, SHA-256 verificado, extração local, sem 
 Prism: prepara o componente NeoForge e Java da instância; Jogar usa `--dir` e `--launch`. O Prism conclui bibliotecas e autenticação no primeiro início. Outros launchers: prepara o layout padrão e abre o launcher; formatos próprios exigem seleção/importação do perfil.
 
 Os testes e limites estão no guia do instalador anexado ao Release v0.9.0.
+
+## TLauncher
+
+Feche o launcher e escolha TLauncher. Se o caminho não for detectado, use o ícone de pasta do TL para localizar a raiz do jogo, depois selecione essa pasta ou versions no instalador. A versão local Abyssal-Souls fica em versions/Abyssal-Souls. Atualize a lista do TL e confirme que a pasta do jogo corresponde à versão. Se o TL usar a pasta global para versões locais, crie um perfil isolado NeoForge 21.1.268 no TL MODS e selecione a pasta desse perfil no instalador. Configure Java 21 no TL se necessário. O botão abre o launcher para escolha do perfil. O instalador não modifica autenticação nem fornece contas.
+
+Teste em pasta isolada com caminho personalizado e instalação completa dos 181 JARs. A abertura no próprio TLauncher ainda não foi validada.

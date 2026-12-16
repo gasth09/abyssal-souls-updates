@@ -183,10 +183,10 @@ namespace Souls
 					RefreshPath();
 				}
 			};
-			int num2 = list.FindIndex((Target t) => t.Mode == "prism" && t.Title.ToLowerInvariant().Contains("abyssal") && Install.IsPack(t.Path));
+			int num2 = list.FindIndex((Target t) => (t.Mode == "prism" || t.Mode=="tl") && t.Title.ToLowerInvariant().Contains("abyssal") && Install.IsPack(t.Path));
 			if (num2 < 0)
 			{
-				num2 = list.FindIndex((Target t) => (t.Mode == "prism" && t.Path != "") || t.Mode == "official");
+				num2 = list.FindIndex((Target t) => ((t.Mode == "prism" || t.Mode=="tl") && t.Path != "") || t.Mode == "official");
 			}
 			options.SelectedIndex = ((num2 >= 0) ? num2 : (list.Count - 1));
 			Btn("Browse").Click += delegate
@@ -210,7 +210,7 @@ namespace Souls
 			};
 			Btn("Folder").Click += delegate
 			{
-				if (Directory.Exists(dest.Text))
+                if (Directory.Exists(dest.Text))
 				{
 					Process.Start("explorer.exe", "\"" + dest.Text + "\"");
 				}
@@ -263,7 +263,8 @@ namespace Souls
 			string text = ((latest == null) ? "0.7.0" : latest.version);
 			Txt("Count").Text = ((latest == null) ? 157 : latest.files.Count((Item k) => k.path.StartsWith("mods/"))) + " mods   ·   v" + text;
 			Txt("Hint").Text = ((mode == "manual") ? "O Java e o NeoForge serão preparados aqui. Use uma pasta exclusiva e selecione este perfil no launcher compatível." : ((mode == "official") ? "O instalador criará um perfil separado. Feche o launcher e mantenha a internet conectada." : (flag ? "Seus mundos, favoritos e controles serão mantidos. Feche o jogo e o Prism antes de continuar." : "Java e perfil NeoForge automáticos. O Prism conclui as bibliotecas ao clicar em Jogar. Feche o launcher antes de instalar.")));
-			dest.ToolTip = dest.Text;
+			if(mode=="tl") Txt("Hint").Text="Feche o TLauncher. Use a pasta do jogo ou um perfil TL MODS vazio com NeoForge 21.1.268. Confira o diretório da versão antes de jogar.";
+            dest.ToolTip = dest.Text;
 			Status(0, (dest.Text == "") ? "Escolha o destino para continuar." : (flag ? "Instalação encontrada. Apenas arquivos diferentes serão copiados." : "Instalador leve · baixa os arquivos necessários · requer internet"));
 		}
 
@@ -272,7 +273,8 @@ namespace Souls
 			using (FolderBrowserDialog folderBrowserDialog = new FolderBrowserDialog())
 			{
 				folderBrowserDialog.Description = ((Mode.Mode == "prism") ? "Escolha a pasta instances do Prism para criar uma instância Abyssal-Souls, ou uma instância já configurada." : "Selecione a pasta do jogo, onde ficam mods e config. Use uma instância limpa com NeoForge 21.1.268.");
-				if (Directory.Exists(dest.Text))
+				if(Mode.Mode=="tl") folderBrowserDialog.Description="Escolha a pasta do jogo do TLauncher, versions ou o perfil TL MODS.";
+                if (Directory.Exists(dest.Text))
 				{
 					folderBrowserDialog.SelectedPath = dest.Text;
 				}
@@ -281,6 +283,10 @@ namespace Souls
 					return;
 				}
 				string text = folderBrowserDialog.SelectedPath;
+                if(Mode.Mode=="tl"){
+                    try { text=TL.Game(text); TL.Existing(text); }
+                    catch(Exception ex){Status(0,ex.Message);return;}
+                }
 				if (Mode.Mode == "prism")
 				{
 					if (File.Exists(Path.Combine(text, "mmc-pack.json")))

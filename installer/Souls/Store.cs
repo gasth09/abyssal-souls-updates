@@ -292,6 +292,7 @@ namespace Souls
 				}
 			};
 			action(inst, "Prism", "prism");
+            TL.Detect(results);
 			string text3 = Path.Combine(Roam, ".minecraft");
 			if (Profile(text3) != null)
 			{

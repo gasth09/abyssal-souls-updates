@@ -288,9 +288,9 @@ namespace Souls
 			Directory.Delete(path);
 		}
 
-		private void Official(FileStream src, bool manual)
+		private void Official(FileStream src, bool manual, bool tl=false)
 		{
-			string text = Store.Root(manual ? game : OfficialRoot);
+			string text = tl ? TL.Root(game) : Store.Root(manual ? game : OfficialRoot);
 			string text2 = Store.Profile(text);
 			if (text2 == null && !manual)
 			{
@@ -389,7 +389,8 @@ namespace Souls
 				foreach (string text6 in array5)
 				{
 					string text7 = text6.Substring(text3.Length + 1).Replace('\\', '/');
-					string path3 = Store.Under(text, text7);
+					if(tl && text7.StartsWith("versions/") && !text7.StartsWith("versions/neoforge-21.1.268/")) continue;
+                    string path3 = Store.Under(text, text7);
 					if (File.Exists(path3) && Store.HashFile(path3) != Store.HashFile(text6) && !text7.Contains("neoforge-21.1.268"))
 					{
 						throw new IOException("Biblioteca compartilhada diferente. O original foi preservado: " + text7);
@@ -397,7 +398,15 @@ namespace Souls
 					Add(text6, text, text7, "launcher");
 				}
 			}
-			if (text2 == null) text2 = Store.Under(text, "launcher_profiles.json");
+			if(tl) {
+                if(!TL.Existing(game)) {
+                    var profile=Store.Json().Deserialize<Dictionary<string,object>>(File.ReadAllText(Path.Combine(text3,"versions/neoforge-21.1.268/neoforge-21.1.268.json")));
+                    profile["id"]=TL.Id;
+                    Add(PutBytes(Encoding.UTF8.GetBytes(Store.Json().Serialize(profile))),game,TL.Id+".json","jogo");
+                }
+                return;
+            }
+            if (text2 == null) text2 = Store.Under(text, "launcher_profiles.json");
             Dictionary<string, object> dictionary = File.Exists(text2) ? Store.Json().Deserialize<Dictionary<string, object>>(File.ReadAllText(text2)) : new Dictionary<string,object>();
 			object value2;
 			if (!dictionary.TryGetValue("profiles", out value2))
@@ -440,6 +449,7 @@ namespace Souls
 		{
 			Index selected = Selected;
 			game = Store.Root(target.Path);
+            if(target.Mode=="tl"){TL.Root(game);TL.Existing(game);}
 			Check();
 			if (new string[7]
 			{
@@ -504,8 +514,8 @@ namespace Souls
 						{
 							Official(src, false);
 						}
-						if (target.Mode == "manual") Official(src, true);
-                        int num = ((target.Mode == "official" || target.Mode == "manual") ? 20 : 3);
+						if (target.Mode == "manual" || target.Mode=="tl") Official(src, true, target.Mode=="tl");
+                        int num = ((target.Mode == "official" || target.Mode == "manual" || target.Mode=="tl") ? 20 : 3);
 						Dictionary<string, Item> dictionary = (from e in Built.files
 							group e by e.sha512).ToDictionary((IGrouping<string, Item> g) => g.Key, (IGrouping<string, Item> g) => g.First());
 						Progress(num, "Comparando arquivos existentes…");
