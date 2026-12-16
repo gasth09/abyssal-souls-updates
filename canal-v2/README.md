@@ -1,3 +1,3 @@
-# Canal v2 • 0.10.0
+# Canal v2 • 0.11.0
 
-Catálogo assinado do instalador Lite v2 e TL. O instalador 0.10.0 oferece um perfil gráfico opcional. As versões anteriores do v2 preservam as configurações existentes. O canal legado permanece na 0.8.0.
+Atualização assinada do instalador Lite v2 e TL. O canal legado permanece na 0.8.0.

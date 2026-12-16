@@ -30,7 +30,7 @@
 <Grid Name="Backdrop" IsHitTestVisible="False" ClipToBounds="True"/>
 <Border Name="Grip" Height="55" VerticalAlignment="Top" Background="Transparent"/>
 <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="23,19,0,0" IsHitTestVisible="False">
- <Path Data="M 8,0 Q 8,8 16,8 Q 8,8 8,16 Q 8,8 0,8 Q 8,8 8,0" Fill="#A6F3FA"/><TextBlock Text="  A B Y S S A L    /    0.10.0" FontSize="11" FontWeight="SemiBold" Foreground="#BCDEEA"/></StackPanel>
+ <Path Data="M 8,0 Q 8,8 16,8 Q 8,8 8,16 Q 8,8 0,8 Q 8,8 8,0" Fill="#A6F3FA"/><TextBlock Text="  A B Y S S A L    /    0.11.0" FontSize="11" FontWeight="SemiBold" Foreground="#BCDEEA"/></StackPanel>
 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,12,14,0">
 <Button Name="Motion" Width="37" Height="32" Background="#AA06121B" BorderBrush="Transparent" Padding="0" ToolTip="Ligar ou desligar glifos do instalador" Content="✦" FontSize="19" Foreground="#8CEEFA"/>
 <Button Name="Minimize" Width="37" Height="32" Background="#AA06121B" BorderBrush="Transparent" Padding="0" Content="—" ToolTip="Minimizar"/>
