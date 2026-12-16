@@ -11,6 +11,6 @@ O perfil leve usa 6 chunks de visão, 5 de simulação, gráficos rápidos e lim
 
 O servidor traz proteção de aventura no Firmamento e no bunker, círculos de ritual, som, escurecimento e flash na travessia. A intensidade da mudança do campo de visão depende das opções de acessibilidade.
 
-Mods de cliente adicionados • [More Culling](https://modrinth.com/mod/moreculling), [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) e [BadOptimizations](https://modrinth.com/mod/badoptimizations). O código correspondente do More Culling acompanha os anexos. ServerCore é exclusivo do servidor.
+Mods de cliente adicionados • [More Culling](https://modrinth.com/mod/moreculling), [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) e [BadOptimizations](https://modrinth.com/mod/badoptimizations). O código correspondente do More Culling acompanha os anexos. ServerCore ficou desativado na hospedagem após uma falha de inicialização.
 
 SHA-256 do instalador `1b0c34aa92bc6c9df6f236f90528a95fa996b3ac7e88ea140d758c1f6f41a3ad`
