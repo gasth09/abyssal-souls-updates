@@ -1,0 +1,214 @@
+[
+  {
+    "title": "MekaJadeUpgrades (Mekanism addon)",
+    "name": "mekajadeupgrade-1.5-21.1.jar",
+    "project": "https://modrinth.com/mod/mekajadeupgrades-mekanism-addon",
+    "source": "https://github.com/DevDyna/MekaJadeUpgrades",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "version": "1.5-21.1",
+    "version_url": "https://modrinth.com/mod/mekajadeupgrades-mekanism-addon/version/8lDrSZkP",
+    "url": "https://cdn.modrinth.com/data/raKykFMP/versions/8lDrSZkP/mekajadeupgrade-1.5-21.1.jar",
+    "size": 9111,
+    "sha512": "562bc46547f5f188eae63e92697a9d195df508570c7a3c1372074299672b8b1df9d6916d74ae60670b1da2f2272ab3ecad6e26c53a138cd158ac664790ef8bdf",
+    "sha256": "9976a2208ecf9142090f9ed935e4fb1fc974987140d684f2bb97ada00f33bbdd",
+    "modids": [
+      "mekajadeupgrade"
+    ],
+    "filename": "mekajadeupgrade-1.5-21.1.jar"
+  },
+  {
+    "title": "Applied Mekanistics",
+    "name": "Applied-Mekanistics-1.6.3.jar",
+    "project": "https://modrinth.com/mod/applied-mekanistics",
+    "source": "https://github.com/AppliedEnergistics/Applied-Mekanistics",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "version": "1.6.3",
+    "version_url": "https://modrinth.com/mod/applied-mekanistics/version/TpUCzFaW",
+    "url": "https://cdn.modrinth.com/data/IiATswDj/versions/TpUCzFaW/Applied-Mekanistics-1.6.3.jar",
+    "size": 149709,
+    "sha512": "1a693c3c05862805bd88cf1265fd4b9b98b2da4efe986c9ff26efa0e675df14373983ffdf7ededb26f07864b6702fabc299ac1a06fb8fa35de0b341b596dbf9b",
+    "sha256": "8946fea39451dbce8e709dedbef40a52ba337bdf7a25ac0c4b503800b1bf0773",
+    "modids": [
+      "appmek"
+    ],
+    "filename": "Applied-Mekanistics-1.6.3.jar"
+  },
+  {
+    "title": "Pipez",
+    "name": "pipez-neoforge-1.21.1-1.2.31.jar",
+    "project": "https://modrinth.com/mod/pipez",
+    "source": "https://github.com/henkelmax/pipez",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "version": "neoforge-1.21.1-1.2.31",
+    "version_url": "https://modrinth.com/mod/pipez/version/BPGKb8pi",
+    "url": "https://cdn.modrinth.com/data/iRmWy6ga/versions/BPGKb8pi/pipez-neoforge-1.21.1-1.2.31.jar",
+    "size": 456599,
+    "sha512": "7291230b62104b73b04564d6d39ba18d11134a5713ee79242c7ae8885d07c4efb5f5d0ab75b8ff9aba3119ed8163d0c5488ad603a2db21b92dc35715b723ce5e",
+    "sha256": "9b37e922443ea3452daeacbfba4bcf69de07692183c4ee09f1d1e82c9fc5cc5f",
+    "modids": [
+      "pipez"
+    ],
+    "filename": "pipez-neoforge-1.21.1-1.2.31.jar"
+  },
+  {
+    "title": "MEGA Cells",
+    "name": "megacells-4.11.0.jar",
+    "project": "https://modrinth.com/mod/mega",
+    "source": "https://github.com/62832/MEGACells",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "version": "4.11.0",
+    "version_url": "https://modrinth.com/mod/mega/version/RPG4EriK",
+    "url": "https://cdn.modrinth.com/data/jjuIRIVr/versions/RPG4EriK/megacells-4.11.0.jar",
+    "size": 1137276,
+    "sha512": "a4d35f68a5103443930b132684bb30e715d7c92c8cb3b7c6b4151e728ae05b1d5d8d39ea33df0826f6cb5ca94dca5948a0b220119d76f5597d1e3cb881bfeca0",
+    "sha256": "4a89663cc913f5bc8fd00f1a7146a2ad4b45bb4dd8bca245a445a636044d4762",
+    "modids": [
+      "megacells"
+    ],
+    "filename": "megacells-4.11.0.jar"
+  },
+  {
+    "title": "More Mekanism Processing",
+    "name": "MoreMekanismProcessing-1.21.1-6.4.jar",
+    "project": "https://modrinth.com/mod/more-mekanism-processing",
+    "source": "https://github.com/gisellevonbingen-Minecraft/MoreMekanismProcessing",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "version": "6.4",
+    "version_url": "https://modrinth.com/mod/more-mekanism-processing/version/VvkdSVU7",
+    "url": "https://cdn.modrinth.com/data/fVa04tKz/versions/VvkdSVU7/MoreMekanismProcessing-1.21.1-6.4.jar",
+    "size": 619913,
+    "sha512": "fdf9151cda2606625848d32fa0bbd01bcb4db7f53cc9a5526faf1a6d374e70fca913e59591bcadc599364ca9722200a737eab4382b8678936a613976916b962e",
+    "sha256": "880aaa75a681e235b2efed2934b1ee0c185201f75dfd35ca18cb6cf8d8654f18",
+    "modids": [
+      "moremekanismprocessing"
+    ],
+    "filename": "MoreMekanismProcessing-1.21.1-6.4.jar"
+  },
+  {
+    "title": "Applied Energistics 2 Wireless Terminals",
+    "name": "ae2wtlib-19.6.1.jar",
+    "project": "https://modrinth.com/mod/applied-energistics-2-wireless-terminals",
+    "source": "https://github.com/Mari023/AE2WirelessTerminalLibrary",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "version": "19.6.1",
+    "version_url": "https://modrinth.com/mod/applied-energistics-2-wireless-terminals/version/2qu7ZbnL",
+    "url": "https://cdn.modrinth.com/data/pNabrMMw/versions/2qu7ZbnL/ae2wtlib-19.6.1.jar",
+    "size": 254263,
+    "sha512": "2157e9e2682a750153b8ca6b539a791c4b641884f66296bb82911d46e831069bc3c7bd4028500aa0b792d903068a3aa3184123d8d17e0e40c350be0e224dc7cf",
+    "sha256": "fbb3f1509b632e6e0bc430bcb1ec12e2ca4a3b3a6a16b3823fcae0ebae50d65b",
+    "modids": [
+      "ae2wtlib"
+    ],
+    "filename": "ae2wtlib-19.6.1.jar"
+  },
+  {
+    "title": "AdvancedAE",
+    "name": "AdvancedAE-1.6.12-1.21.1.jar",
+    "project": "https://modrinth.com/mod/advancedae",
+    "source": "https://github.com/pedroksl/AdvancedAE/tree/master",
+    "license": {
+      "id": "LGPL-3.0-or-later",
+      "name": "GNU Lesser General Public License v3.0 or later",
+      "url": null
+    },
+    "version": "1.6.12-1.21.1",
+    "version_url": "https://modrinth.com/mod/advancedae/version/ablTMAjP",
+    "url": "https://cdn.modrinth.com/data/rxYaglEe/versions/ablTMAjP/AdvancedAE-1.6.12-1.21.1.jar",
+    "size": 4791255,
+    "sha512": "ab61c57355649a967a0bcf6b9413cd6b62728d26e914543b3231eea33bde5571536bd589ae1ac026d46799711508c942284c3419e19ff5d5bf80f1045442f33a",
+    "sha256": "a01d9718667ac13899013e91c5b0b7708b9b9db1da9b8e380772dde54bbe8f41",
+    "modids": [
+      "advanced_ae"
+    ],
+    "filename": "AdvancedAE-1.6.12-1.21.1.jar"
+  },
+  {
+    "title": "Easy Villagers",
+    "name": "easy-villagers-neoforge-1.21.1-1.1.49.jar",
+    "project": "https://modrinth.com/mod/easy-villagers",
+    "source": "https://github.com/henkelmax/easy-villagers",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "version": "neoforge-1.21.1-1.1.49",
+    "version_url": "https://modrinth.com/mod/easy-villagers/version/Z8Z2WZUm",
+    "url": "https://cdn.modrinth.com/data/Kaov2qgi/versions/Z8Z2WZUm/easy-villagers-neoforge-1.21.1-1.1.49.jar",
+    "size": 456636,
+    "sha512": "8d74ed2130cc8b5b07b71378abb645f2e6326580b5f3a8ceb5ab3ae7be8a80d17b2e9afb302b82173d572f65e415696786de58676968c818879731404e23806e",
+    "sha256": "430a4b534c27d2fbbdf6c40bc3b9887a89a59d1a8cad6301246afc66dc721715",
+    "modids": [
+      "easy_villagers"
+    ],
+    "filename": "easy-villagers-neoforge-1.21.1-1.1.49.jar"
+  },
+  {
+    "filename": "MysticalAgriculture-1.21.1-8.0.30.jar",
+    "source": "https://modrinth.com/mod/mystical-agriculture/version/5ujEK1jL",
+    "url": "https://cdn.modrinth.com/data/C95ReXie/versions/5ujEK1jL/MysticalAgriculture-1.21.1-8.0.30.jar",
+    "author": "BlakeBr0",
+    "license": "MIT",
+    "license_url": "https://github.com/BlakeBr0/MysticalAgriculture",
+    "size": 2328395,
+    "sha512": "eb5e8c16c5367b709ca2d4465e70242b928b821b69a948f2337e281b626e6624711a73b62491549fd0cdfe823fc4bf0daf21f6eae4b71be4139b8b7bef29ad98",
+    "sha1": "2fcfea73ce5a2714eb0fe0ddf1ec0a318cbe4e11"
+  },
+  {
+    "filename": "Cucumber-1.21.1-8.0.16.jar",
+    "source": "https://modrinth.com/mod/cucumber/version/8421rqFF",
+    "url": "https://cdn.modrinth.com/data/Rw1NrDzF/versions/8421rqFF/Cucumber-1.21.1-8.0.16.jar",
+    "author": "BlakeBr0",
+    "license": "MIT",
+    "license_url": "https://github.com/BlakeBr0/Cucumber",
+    "size": 275588,
+    "sha512": "fbc63f23f827061b2a45f33a3867e105268b5a51d9ca92ba3bacd2e2a0af847eb4c367e726a62a455b841e503f8ce73ea9e180285670ddf3ec18a8ba4e72da7d",
+    "sha1": "0e97553af44d39d1976fe6feb4baf1c30c6b2f06"
+  },
+  {
+    "filename": "MysticalCustomization-1.21.1-6.0.2.jar",
+    "source": "https://modrinth.com/mod/mystical-customization/version/ACBylvtB",
+    "url": "https://cdn.modrinth.com/data/lNK9A4rh/versions/ACBylvtB/MysticalCustomization-1.21.1-6.0.2.jar",
+    "author": "BlakeBr0",
+    "license": "MIT",
+    "license_url": "https://github.com/BlakeBr0/MysticalCustomization",
+    "size": 49374,
+    "sha512": "40283780eed9fd66c92dccd767f4dcb468ce8af1ef95f30d57ef5eba2a383fe3484c3cb7791835eb198c97e8940f2564dd15b487432b7b4e6b09f2962af4276c",
+    "sha1": "483c44e51b8f4c8dd24c239f945a819da766d219"
+  },
+  {
+    "filename": "applied-agristics-1.4.2.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/applied-agristics/files/10268527",
+    "url": "https://mediafilez.forgecdn.net/files/10268/527/applied-agristics-1.4.2.jar",
+    "author": "sudabake",
+    "license": "LGPL-3.0",
+    "license_url": "https://github.com/sudabake/applied-agristics",
+    "size": 725737,
+    "sha512": "7c9f27402c9b246bc1b9946eb7b14fa86676cdfff28b9e4ea75c68aefa0dbd758fc3664047375e84295c7e938afdf6a77c2c394f70acfd570dda8995ef01b579",
+    "sha1": "c1d53b7a615a7cf9825034775ad8482fa15a1fa6"
+  }
+]
