@@ -1,21 +1,35 @@
 # Abyssal Souls · Atualizações
 
-## 0.13.0 · Raízes do Horizonte
+## 0.14.0 · Maré Arcana
 
-### [Baixar o instalador V4.1 para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/v0.13.0/Abyssal-Souls-Installer-V4.1.exe)
+### [Baixar o instalador V4.1 para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/v0.14.0/Abyssal-Souls-Installer-V4.1.exe)
 
-**Se você usa o V4 ou uma versão anterior, baixe o V4.1 uma vez.** Ele acessa os arquivos oficiais do Modrinth e CurseForge e instala as receitas de balanceamento. O canal dos instaladores antigos permanece na 0.12.0 ou anterior.
+Feche o jogo e atualize a mesma instância pelo V4.1. Para uma instalação nova, escolha **Instalar**.
 
-1. Feche o jogo e o launcher. Abra o V4.1 e escolha o launcher e a mesma instância do Abyssal Souls.
-2. Confira a pasta de mods e clique em **Atualizar**. Se o perfil for novo, use **Instalar**. O V4.1 reaproveita arquivos verificados e mantém os mundos e controles.
-3. Abra o perfil indicado ao final. No TLauncher, atualize a lista de versões e selecione o perfil do pacote. Use Minecraft 1.21.1, Java 21 e NeoForge 21.1.268.
+# ABYSSAL SOULS | 0.14.0
+## __Maré Arcana__
+> Dá pra trocar a espada por um grimório sem começar outra sequência de missões. As novas magias entram direto nos sistemas que você já conhece.
 
-**50 missões em seis capítulos novos**. Comece no capítulo 22 após a Rota de fuga. As caçadas dos capítulos 06 e 07 levam aos capítulos 25 e 26, com doze olhos diferentes para sua equipe. Cada olho só pode ser resgatado uma vez por equipe. Combinem quem vai buscá-lo.
+### Magia e combate
+**Ars Elemental** amplia as opções de fogo, água, terra e ar. **Cataclysm: Spellbooks** traz feitiços como Void Beam, Comet Shower e Gravity Storm para os grimórios do Iron’s.
 
-**Indústria e agricultura**. Redes ME, químicos, terminais, tubulações, aldeões e canteiros especiais. A Naga e a Hidra protegem as plantações raras. O cultivo de netherita exige vitória no End. A armadura quântica foi desativada.
+- **14 ataques pesados** usam 30% mais mana e ficam com 68% da potência padrão.
+- **17 outros feitiços** usam 15% mais mana e ficam com 82% da potência padrão.
+- Desconto de mana dos focos menor e maior — ~~15% e 25%~~ **10% e 16%**.
+- As lentes de perfuração e de corrente agora têm limites de **4 e 7**.
 
-**FTB Ultimine** aceita mão vazia. O custo de fome, o intervalo, o limite de blocos e os requisitos de coleta do próprio Minecraft continuam valendo.
+### __Seu personagem__
+**SkinRestorer** e **3D Skin Layers** trazem troca de skin e volume nas camadas externas. O **Simple Hats** adiciona chapéus ao loot.
 
-[Discord do Abyssal Souls](https://discord.gg/K4xE6zTZ24) · [Mods e fontes](https://github.com/gasth09/abyssal-souls-updates/blob/v0.13.0/releases/0.13.0/fontes.json)
+**Weaver’s Cosmetics** ganhou quatro receitas na bancada. Combine um peitoral de couro, uma pena e uma barra de ouro com um destes materiais, em qualquer ordem.
 
-[Versões anteriores](https://github.com/gasth09/abyssal-souls-updates/releases)
+> Corante branco ou preto — Anjo ou Anjo Caído
+> Fragmento de ametista ou obsidiana — Dragão de Ametista ou de Ônix
+
+**Manas Cosmetics** ganhou três auras para o kit do servidor — Maré Astral, Eclipse Violeta e Brasa Solar.
+
+### Música
+**Show the Lyrics** exibe letras de músicas compatíveis quando disponíveis.
+
+
+[Discord](https://discord.gg/K4xE6zTZ24)

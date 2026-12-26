@@ -1,0 +1,90 @@
+[
+  {
+    "filename": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+    "project": "https://modrinth.com/mod/3dskinlayers/version/OoBtZ9io",
+    "sha512": "b214afd0fefb5253b1324e9f6668793fa296e5b44e35bf52645c1eb6db8f852fecc625e55780cd76e5b6cf998c848bce603b2c8dabb5c455d02a3fab81c2ddd9",
+    "size": 1905793,
+    "role": "client"
+  },
+  {
+    "filename": "aces_spell_utils-1.2.7.5-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/7Jy4rK9m/versions/TqHb6wO4/aces_spell_utils-1.2.7.5-1.21.1.jar",
+    "project": "https://modrinth.com/mod/aces-spell-utils/version/TqHb6wO4",
+    "sha512": "b521273ca9500caee79b5b8a71aafaca2ceeb110dbe8e5ccde9b5f5c80c36838bcf730887a35b030c864521696fba539d3bd6762f69e82c4ee7e12707f8c85af",
+    "size": 401499,
+    "role": "both"
+  },
+  {
+    "filename": "ars_elemental-1.21.1-0.7.12.4.jar",
+    "url": "https://mediafilez.forgecdn.net/files/10384/458/ars_elemental-1.21.1-0.7.12.4.jar",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/ars-elemental/files/10384458",
+    "sha512": "817cdd0a5f5a291a5a1389014374941737628fae1ebb2460ce0d07f339df53d0b6d879a307ac8b93dd2f773f357feb1f0ff92f0a24a88a5e14428397b124b648",
+    "size": 2525929,
+    "role": "both"
+  },
+  {
+    "filename": "azurelib-neo-1.21.1-3.2.15.jar",
+    "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/2XdshL4n/azurelib-neo-1.21.1-3.2.15.jar",
+    "project": "https://modrinth.com/mod/azurelib/version/2XdshL4n",
+    "sha512": "63f36d904e0024b981d4459f0fe0ec7661f6bbec0e95c5e9a730a10da36c0ac5d619c257ed4ffb72837050c99bfe358952c27f79f23e634a7bced4b30d209193",
+    "size": 1436195,
+    "role": "both"
+  },
+  {
+    "filename": "cataclysm_spellbooks-1.1.15-1.21.jar",
+    "url": "https://cdn.modrinth.com/data/3FEg0A8D/versions/7fmcTGwb/cataclysm_spellbooks-1.1.15-1.21.jar",
+    "project": "https://modrinth.com/mod/cataclysm-spellbooks/version/7fmcTGwb",
+    "sha512": "358e87690ea1b1a341d6edfe3b0ec145acc0e668a4872e32f3c0530b466303f645fd5a572af27fca740e5ce1b9bc4c74c6e0b2ca31b08588c36dac4f46e4fa6c",
+    "size": 1184270,
+    "role": "both"
+  },
+  {
+    "filename": "manas_cosmetics-neoforge-client-1.0.7.jar",
+    "url": "https://mediafilez.forgecdn.net/files/9345/333/manas_cosmetics-neoforge-client-1.0.7.jar",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/manas-cosmetics/files/9345333",
+    "sha512": "6b6ba8d18a44a177fe96fb5e0ce4d2360eee8a5311916bd7bcf84c07e70644545a9bf9a97de5cb15c3536c7838a36412d92e62408b77d4a55fbda25b1ad74b15",
+    "size": 712566,
+    "role": "client"
+  },
+  {
+    "filename": "manas_cosmetics-neoforge-server-1.0.7.jar",
+    "url": "https://mediafilez.forgecdn.net/files/9345/339/manas_cosmetics-neoforge-server-1.0.7.jar",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/manas-cosmetics/files/9345339",
+    "sha512": "7fefd32171f099f4b42f102430ef8797ea8741b03f96aecd09827bc227e9210d3b1b2572e356ca4cd8f19b2127c2fd135bed311db6889283a45a478431a23bc0",
+    "size": 1613084,
+    "role": "server"
+  },
+  {
+    "filename": "showthelyrics-2.2.3-1.21.1-neoforge.jar",
+    "url": "https://mediafilez.forgecdn.net/files/10424/170/showthelyrics-2.2.3-1.21.1-neoforge.jar",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/show-the-lyrics/files/10424170",
+    "sha512": "045b7943ab5e422360cbf1ebe859273b5e041c967d91dd490be35bcffe10ec2c1b546b08b3408dd84b64048ce1d726d7784fbf27290250de61ddccf850f59c80",
+    "size": 2463267,
+    "role": "client"
+  },
+  {
+    "filename": "simplehats-neoforge-1.21.1-0.4.1.jar",
+    "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/t7zbSooi/simplehats-neoforge-1.21.1-0.4.1.jar",
+    "project": "https://modrinth.com/mod/simple-hats/version/t7zbSooi",
+    "sha512": "db4f65911bdfaf21d68dc2d930ef0053069d6c518177b19095c051e0ba77754862c334215c7e613dda90351a86880995e043038ceb40987f5bfcfde72eda6cb3",
+    "size": 1407624,
+    "role": "both"
+  },
+  {
+    "filename": "skinrestorer-2.11.1+1.21-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/VW4OYPBP/skinrestorer-2.11.1%2B1.21-neoforge.jar",
+    "project": "https://modrinth.com/mod/skinrestorer/version/VW4OYPBP",
+    "sha512": "3657b23fbbf0148c4a57438cf21f909434d7e1446fcd0c3a539df255781839c7b0e86e903a0800f3104ab6e49fb513d03d6d214977edcc5a17ff5f079b4db13e",
+    "size": 286154,
+    "role": "server"
+  },
+  {
+    "filename": "weavers_cosmetics-neo-1.21.1_v1.1.jar",
+    "url": "https://mediafilez.forgecdn.net/files/8145/247/weavers_cosmetics-neo-1.21.1_v1.1.jar",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/weavers-cosmetics/files/8145247",
+    "sha512": "766c5e4225741308ce195d70a307c9dd8174bc0215e7095662460fef616a1844df042f2c2a7fdade32bfb1868c41dce75823e237dad4921d4caab6aceb40469c",
+    "size": 1457392,
+    "role": "both"
+  }
+]
