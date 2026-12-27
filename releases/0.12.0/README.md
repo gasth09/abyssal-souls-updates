@@ -1,4 +1,4 @@
-**[Instalar no Windows x64 • Abyssal-Souls.msi](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.1.0/Abyssal-Souls.msi)**
+**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.2.0/Abyssal-Souls-Setup.exe)**
 
 ## 0.12.0 · Marés do Fim
 
