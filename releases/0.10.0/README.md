@@ -1,5 +1,6 @@
+**[Baixar o launcher para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.0.0/Abyssal-Launcher.exe)**
+
 ## O Ritual do Firmamento
-[Baixar o instalador TL para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/v0.10.0/Abyssal-Souls-Installer-0.10.0-TL.exe)
 
 1. Feche o Minecraft e o launcher. Escolha a instalação do Abyssal Souls.
 2. Use **Baixar e atualizar**. Quem já tem o instalador v2 com TL pode usar o mesmo canal.

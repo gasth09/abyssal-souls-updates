@@ -1,35 +1,19 @@
-# Abyssal Souls · Atualizações
+# Abyssal Souls Launcher 1.0.0
 
-## 0.14.0 · Maré Arcana
+**[Baixar o launcher para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.0.0/Abyssal-Launcher.exe)**
 
-### [Baixar o instalador V4.1 para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/v0.14.0/Abyssal-Souls-Installer-V4.1.exe)
+Guarde o executável numa pasta fixa. Abra sempre o mesmo arquivo. Ele confere a assinatura das novas versões e, quando houver uma atualização do launcher, prepara a troca para a próxima abertura.
 
-Feche o jogo e atualize a mesma instância pelo V4.1. Para uma instalação nova, escolha **Instalar**.
+## Primeira vez
+1. Feche o Minecraft. Escolha o launcher que você já usa e confira a pasta do jogo. Se já tiver o Abyssal Souls, selecione a mesma instância.
+2. Clique em **Instalar** ou **Atualizar**. Java 21 e NeoForge 21.1.268 são usados pelo pacote para Minecraft 1.21.1.
+3. No Prism, use **Entrar no servidor**. Nos demais launchers, abra o perfil indicado e conecte em `abyssalsouls.minecrafthost.com.br`.
 
-# ABYSSAL SOULS | 0.14.0
-## __Maré Arcana__
-> Dá pra trocar a espada por um grimório sem começar outra sequência de missões. As novas magias entram direto nos sistemas que você já conhece.
+## Preferências
+- **Auto** liga ou desliga as atualizações automáticas do modpack na instância selecionada. A atualização manual permanece disponível.
+- **Guarda-roupa** importa skins PNG 64 × 64 para prévia local. Arraste a barra para girar o modelo e experimente as auras. Use o perfil oficial para aplicar sua skin e o comando no jogo para equipar cosméticos liberados.
+- **Corrigir** verifica arquivos e restaura as configurações distribuídas. Faça uma cópia das suas personalizações antes de usar.
 
-### Magia e combate
-**Ars Elemental** amplia as opções de fogo, água, terra e ar. **Cataclysm: Spellbooks** traz feitiços como Void Beam, Comet Shower e Gravity Storm para os grimórios do Iron’s.
+Esta edição usa a sessão do launcher de Minecraft instalado. Não digite sua senha no Abyssal Souls. O executável não possui certificado Windows de editor. A assinatura interna protege as atualizações.
 
-- **14 ataques pesados** usam 30% mais mana e ficam com 68% da potência padrão.
-- **17 outros feitiços** usam 15% mais mana e ficam com 82% da potência padrão.
-- Desconto de mana dos focos menor e maior — ~~15% e 25%~~ **10% e 16%**.
-- As lentes de perfuração e de corrente agora têm limites de **4 e 7**.
-
-### __Seu personagem__
-**SkinRestorer** e **3D Skin Layers** trazem troca de skin e volume nas camadas externas. O **Simple Hats** adiciona chapéus ao loot.
-
-**Weaver’s Cosmetics** ganhou quatro receitas na bancada. Combine um peitoral de couro, uma pena e uma barra de ouro com um destes materiais, em qualquer ordem.
-
-> Corante branco ou preto — Anjo ou Anjo Caído
-> Fragmento de ametista ou obsidiana — Dragão de Ametista ou de Ônix
-
-**Manas Cosmetics** ganhou três auras para o kit do servidor — Maré Astral, Eclipse Violeta e Brasa Solar.
-
-### Música
-**Show the Lyrics** exibe letras de músicas compatíveis quando disponíveis.
-
-
-[Discord](https://discord.gg/K4xE6zTZ24)
+[Discord](https://discord.gg/K4xE6zTZ24) · [Notas do modpack 0.14.0](https://github.com/gasth09/abyssal-souls-updates/releases/tag/v0.14.0)

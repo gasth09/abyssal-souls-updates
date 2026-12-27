@@ -1,8 +1,8 @@
+**[Baixar o launcher para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.0.0/Abyssal-Launcher.exe)**
+
 ## 0.12.0 · Marés do Fim
 
-[Instalador de Windows com suporte a TL](https://github.com/gasth09/abyssal-souls-updates/releases/download/v0.12.0/Abyssal-Souls-Installer-0.11.0-TL.exe)
 
-Feche o jogo e o launcher. Abra o instalador e confira a versão **0.12.0** no canal de atualizações antes de clicar em **Baixar e atualizar**. O nome do programa continua em 0.11.0. Quem já usa o instalador Lite v2 ou TL pode continuar com ele.
 
 A atualização traz o Astrário do End, o Leviatã, uma baleia colossal e quatro capítulos de missões. Há efeitos luminosos durante o combate. Use **F9** para ajustar a intensidade.
 

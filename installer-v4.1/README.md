@@ -1,10 +1,9 @@
+**[Baixar o launcher para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.0.0/Abyssal-Launcher.exe)**
+
 ## 0.13.0 · Raízes do Horizonte
 
-### [Baixar o instalador V4.1 para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/v0.13.0/Abyssal-Souls-Installer-V4.1.exe)
 
-**Se você usa o V4 ou uma versão anterior, baixe o V4.1 uma vez.** Ele acessa os arquivos oficiais do Modrinth e CurseForge e instala as receitas de balanceamento. O canal dos instaladores antigos permanece na 0.12.0 ou anterior.
 
-1. Feche o jogo e o launcher. Abra o V4.1 e escolha o launcher e a mesma instância do Abyssal Souls.
 2. Confira a pasta de mods e clique em **Atualizar**. Se o perfil for novo, use **Instalar**. O V4.1 reaproveita arquivos verificados e mantém os mundos e controles.
 3. Abra o perfil indicado ao final. No TLauncher, atualize a lista de versões e selecione o perfil do pacote. Use Minecraft 1.21.1, Java 21 e NeoForge 21.1.268.
 

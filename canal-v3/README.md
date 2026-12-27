@@ -1,10 +1,10 @@
+**[Baixar o launcher para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.0.0/Abyssal-Launcher.exe)**
+
 # Abyssal Souls · Atualizações
 
 ## 0.14.0 · Maré Arcana
 
-### [Baixar o instalador V4.1 para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/v0.14.0/Abyssal-Souls-Installer-V4.1.exe)
 
-Feche o jogo e atualize a mesma instância pelo V4.1. Para uma instalação nova, escolha **Instalar**.
 
 # ABYSSAL SOULS | 0.14.0
 ## __Maré Arcana__
