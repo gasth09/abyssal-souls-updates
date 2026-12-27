@@ -1,4 +1,4 @@
-**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.3.0/Abyssal-Souls-Setup.exe)**
+**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.3.1/Abyssal-Souls-Setup.exe)**
 
 ## 0.11.0 · Órbitas do Firmamento
 

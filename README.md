@@ -1,8 +1,16 @@
-# Abyssal Souls Launcher 1.3.0
+# Abyssal Souls Launcher 1.3.1
 
-**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.3.0/Abyssal-Souls-Setup.exe)**
+**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.3.1/Abyssal-Souls-Setup.exe)**
 
 Se você já instalou uma versão anterior do launcher, feche as janelas do launcher e abra o atalho novamente. A atualização é automática.
+
+## Nova tela de atualização
+
+A partir da 1.3.1, o launcher mostra o download, a instalação e a verificação em uma janela com a arte do santuário. Quando terminar, ele reabre sozinho. Se houver falha, a tela oferece uma nova tentativa.
+
+Quem atualiza pela versão antiga ainda pode ver a janela padrão do Windows nesta transição. O modpack permanece na versão 0.14.1.
+
+![Atualização do launcher](https://raw.githubusercontent.com/gasth09/abyssal-souls-updates/main/launcher/atualizacao.png)
 
 ## Primeira instalação
 
@@ -13,7 +21,7 @@ Se você já instalou uma versão anterior do launcher, feche as janelas do laun
 
 ## Abyssal Souls 0.14.1 · Customizar
 
-Feche o jogo, abra o **Abyssal Souls Launcher 1.3.0** e atualize o modpack na mesma instância.
+Feche o jogo, abra o **Abyssal Souls Launcher 1.3.1** e atualize o modpack na mesma instância.
 
 - Em **Customizar**, arraste o personagem para girar e importe uma skin PNG de 64 × 64 pixels. Escolha braços clássicos ou finos.
 - Selecione uma aura desbloqueada e clique em **Aplicar no Abyssal Souls**. As opções incluem Maré Astral, Eclipse Violeta e Brasa Solar.
