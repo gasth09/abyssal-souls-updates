@@ -1,16 +1,10 @@
-# Abyssal Souls Launcher 1.3.1
+# Abyssal Souls Launcher 1.4.0
 
-**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.3.1/Abyssal-Souls-Setup.exe)**
+**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.4.0/Abyssal-Souls-Setup.exe)**
 
 Se você já instalou uma versão anterior do launcher, feche as janelas do launcher e abra o atalho novamente. A atualização é automática.
 
-## Nova tela de atualização
-
-A partir da 1.3.1, o launcher mostra o download, a instalação e a verificação em uma janela com a arte do santuário. Quando terminar, ele reabre sozinho. Se houver falha, a tela oferece uma nova tentativa.
-
-Quem atualiza pela versão antiga ainda pode ver a janela padrão do Windows nesta transição. O modpack permanece na versão 0.14.1.
-
-![Atualização do launcher](https://raw.githubusercontent.com/gasth09/abyssal-souls-updates/main/launcher/atualizacao.png)
+![Início](https://raw.githubusercontent.com/gasth09/abyssal-souls-updates/main/launcher/inicio.png)
 
 ## Primeira instalação
 
@@ -19,19 +13,33 @@ Quem atualiza pela versão antiga ainda pode ver a janela padrão do Windows nes
 3. O aplicativo procura o Prism e, se necessário, baixa e verifica a [edição portátil oficial](https://prismlauncher.org/). Use **Configurações** para escolher outra instância, ajustar o desempenho ou reparar o pacote.
 4. Na página inicial, clique em **Instalar** ou **Atualizar** se necessário. Depois clique em **Jogar**. Na primeira abertura, conclua a configuração e o login Microsoft pelo Prism com uma conta com acesso ao Minecraft Java.
 
-## Abyssal Souls 0.14.1 · Customizar
+# Abyssal Souls 0.15.0
+> **Abyssal Performance** e **Launcher 1.4.0**
 
-Feche o jogo, abra o **Abyssal Souls Launcher 1.3.1** e atualize o modpack na mesma instância.
+## __Customizar__
+Os acessórios do Simple Hats e do Weaver's chegaram ao launcher. Escolha entre **462 opções** para cabeça, tronco, pernas e pés. Pesquise por nome e salve até **três conjuntos**.
 
-- Em **Customizar**, arraste o personagem para girar e importe uma skin PNG de 64 × 64 pixels. Escolha braços clássicos ou finos.
-- Selecione uma aura desbloqueada e clique em **Aplicar no Abyssal Souls**. As opções incluem Maré Astral, Eclipse Violeta e Brasa Solar.
-- A escolha vale para todas as contas que usam a mesma pasta do jogo. A skin é transmitida aos outros jogadores com o mod pelo servidor, sem alterar o perfil Microsoft. Para restaurar, selecione **Skin do jogo** e **Sem aura** e aplique.
-- **Configurações** agora tem as abas **Jogo** e **Manutenção**.
+- Entre no servidor com a versão nova para preencher **Meus itens**.
+- Abra **Customizar → Acessórios**, escolha as peças e clique em **Aplicar no Abyssal Souls**.
+- Mantenha cada item no inventário ou equipado. Se guardar uma peça no baú, o visual dela desaparece. Sua armadura e seus atributos continuam iguais.
 
-O botão confirma a gravação no perfil local. A prévia da aura é ilustrativa. Validação visual com dois jogadores pendente.
+A prévia mostra a skin. Confira o conjunto dentro do jogo, sem comandos.
+
+## __Desempenho__
+- Quando o FPS cai por um período contínuo, o cliente reduz efeitos decorativos distantes. Eles voltam com a recuperação do FPS.
+- O servidor ajusta a distância de simulação entre **4 e 6 chunks** conforme a carga, com visão limitada a **12 chunks**. Máquinas distantes podem pausar fora da área simulada.
+- Adicionamos o [Noisium](https://modrinth.com/mod/noisium) para otimizar a geração de terreno.
+
+## __Como atualizar__
+Feche o Minecraft e reabra o launcher. Aguarde a atualização automática do aplicativo e clique em **Atualizar** na sua instância.
+
+-# Minecraft 1.21.1 · NeoForge 21.1.268 · 214 mods
+
+
+![Acessórios](https://raw.githubusercontent.com/gasth09/abyssal-souls-updates/main/launcher/customizar.png)
 
 O launcher verifica atualizações assinadas a cada abertura. Em Configurações, a opção **Auto** controla separadamente a atualização do modpack. Feche o jogo antes de atualizar.
 
 Desinstale em **Configurações do Windows → Aplicativos → Abyssal Souls Launcher**. Seus arquivos do Prism e Minecraft ficam no PC. O instalador não tem certificado de editor do Windows.
 
-[Discord](https://discord.gg/K4xE6zTZ24) · [Notas do modpack](https://github.com/gasth09/abyssal-souls-updates/releases/tag/v0.14.1)
+[Discord](https://discord.gg/K4xE6zTZ24) · [Notas do modpack](https://github.com/gasth09/abyssal-souls-updates/releases/tag/v0.15.0)

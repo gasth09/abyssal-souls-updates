@@ -1,35 +1,22 @@
-**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.3.1/Abyssal-Souls-Setup.exe)**
+# Abyssal Souls 0.15.0
+> **Abyssal Performance** e **Launcher 1.4.0**
 
-# Abyssal Souls · Atualizações
+## __Customizar__
+Os acessórios do Simple Hats e do Weaver's chegaram ao launcher. Escolha entre **462 opções** para cabeça, tronco, pernas e pés. Pesquise por nome e salve até **três conjuntos**.
 
-## 0.14.0 · Maré Arcana
+- Entre no servidor com a versão nova para preencher **Meus itens**.
+- Abra **Customizar → Acessórios**, escolha as peças e clique em **Aplicar no Abyssal Souls**.
+- Mantenha cada item no inventário ou equipado. Se guardar uma peça no baú, o visual dela desaparece. Sua armadura e seus atributos continuam iguais.
 
+A prévia mostra a skin. Confira o conjunto dentro do jogo, sem comandos.
 
+## __Desempenho__
+- Quando o FPS cai por um período contínuo, o cliente reduz efeitos decorativos distantes. Eles voltam com a recuperação do FPS.
+- O servidor ajusta a distância de simulação entre **4 e 6 chunks** conforme a carga, com visão limitada a **12 chunks**. Máquinas distantes podem pausar fora da área simulada.
+- Adicionamos o [Noisium](https://modrinth.com/mod/noisium) para otimizar a geração de terreno.
 
-# ABYSSAL SOULS | 0.14.0
-## __Maré Arcana__
-> Dá pra trocar a espada por um grimório sem começar outra sequência de missões. As novas magias entram direto nos sistemas que você já conhece.
+## __Como atualizar__
+Feche o Minecraft e reabra o launcher. Aguarde a atualização automática do aplicativo e clique em **Atualizar** na sua instância.
 
-### Magia e combate
-**Ars Elemental** amplia as opções de fogo, água, terra e ar. **Cataclysm: Spellbooks** traz feitiços como Void Beam, Comet Shower e Gravity Storm para os grimórios do Iron’s.
+-# Minecraft 1.21.1 · NeoForge 21.1.268 · 214 mods
 
-- **14 ataques pesados** usam 30% mais mana e ficam com 68% da potência padrão.
-- **17 outros feitiços** usam 15% mais mana e ficam com 82% da potência padrão.
-- Desconto de mana dos focos menor e maior — ~~15% e 25%~~ **10% e 16%**.
-- As lentes de perfuração e de corrente agora têm limites de **4 e 7**.
-
-### __Seu personagem__
-**SkinRestorer** e **3D Skin Layers** trazem troca de skin e volume nas camadas externas. O **Simple Hats** adiciona chapéus ao loot.
-
-**Weaver’s Cosmetics** ganhou quatro receitas na bancada. Combine um peitoral de couro, uma pena e uma barra de ouro com um destes materiais, em qualquer ordem.
-
-> Corante branco ou preto — Anjo ou Anjo Caído
-> Fragmento de ametista ou obsidiana — Dragão de Ametista ou de Ônix
-
-**Manas Cosmetics** ganhou três auras para o kit do servidor — Maré Astral, Eclipse Violeta e Brasa Solar.
-
-### Música
-**Show the Lyrics** exibe letras de músicas compatíveis quando disponíveis.
-
-
-[Discord](https://discord.gg/K4xE6zTZ24)
