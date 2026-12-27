@@ -1,19 +1,21 @@
-# Abyssal Souls Launcher 1.0.0
+# Abyssal Souls Launcher 1.1.0
 
-**[Baixar o launcher para Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.0.0/Abyssal-Launcher.exe)**
+**[Instalar no Windows x64 • Abyssal-Souls.msi](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.1.0/Abyssal-Souls.msi)**
 
-Guarde o executável numa pasta fixa. Abra sempre o mesmo arquivo. Ele confere a assinatura das novas versões e, quando houver uma atualização do launcher, prepara a troca para a próxima abertura.
+Abra o MSI uma vez. Depois use o atalho **Abyssal Souls** na área de trabalho ou no menu Iniciar. Quem usava o executável portátil 1.0.0 também precisa fazer esta instalação inicial.
 
-## Primeira vez
-1. Feche o Minecraft. Escolha o launcher que você já usa e confira a pasta do jogo. Se já tiver o Abyssal Souls, selecione a mesma instância.
-2. Clique em **Instalar** ou **Atualizar**. Java 21 e NeoForge 21.1.268 são usados pelo pacote para Minecraft 1.21.1.
-3. No Prism, use **Entrar no servidor**. Nos demais launchers, abra o perfil indicado e conecte em `abyssalsouls.minecrafthost.com.br`.
+## Para jogar
 
-## Preferências
-- **Auto** liga ou desliga as atualizações automáticas do modpack na instância selecionada. A atualização manual permanece disponível.
-- **Guarda-roupa** importa skins PNG 64 × 64 para prévia local. Arraste a barra para girar o modelo e experimente as auras. Use o perfil oficial para aplicar sua skin e o comando no jogo para equipar cosméticos liberados.
-- **Corrigir** verifica arquivos e restaura as configurações distribuídas. Faça uma cópia das suas personalizações antes de usar.
+1. Na primeira abertura o aplicativo procura o Prism Launcher. Se não encontrar, baixa a [edição portátil oficial](https://prismlauncher.org/) e verifica o arquivo antes de extraí-lo. O botão **Instalar Prism** permite repetir o procedimento.
+2. Escolha o perfil do Prism e clique em **Instalar**. Se já tiver o modpack, selecione a mesma instância para manter seus mundos e controles.
+3. Clique em **Entrar no servidor**. Na primeira vez, conclua a configuração e o login Microsoft no Prism com uma conta que tenha acesso ao Minecraft Java. Se o assistente encerrar sem abrir o jogo, clique novamente em **Entrar no servidor**.
 
-Esta edição usa a sessão do launcher de Minecraft instalado. Não digite sua senha no Abyssal Souls. O executável não possui certificado Windows de editor. A assinatura interna protege as atualizações.
+## Atualizações
 
-[Discord](https://discord.gg/K4xE6zTZ24) · [Notas do modpack 0.14.0](https://github.com/gasth09/abyssal-souls-updates/releases/tag/v0.14.0)
+- **Launcher** — ao abrir, verifica a versão publicada. Se houver uma mais nova, valida a assinatura e o conteúdo do pacote, aciona o Windows Installer e reabre o programa. Não é necessário remover a versão anterior.
+- **Modpack** — ligue **Auto** na instância escolhida ou clique em **Atualizar** quando preferir. Feche o jogo antes de atualizar.
+- **Guarda-roupa** — a prévia de skins e auras é local. Equipar cosméticos liberados requer o comando dentro do jogo.
+
+Para remover o aplicativo, abra **Configurações → Aplicativos → Aplicativos instalados → Abyssal Souls Launcher**. Seus dados do Prism e do Minecraft permanecem no PC. O MSI não tem certificado de editor do Windows. A assinatura interna verifica as atualizações do launcher.
+
+[Discord](https://discord.gg/K4xE6zTZ24) · [Notas da versão 0.14.0 do modpack](https://github.com/gasth09/abyssal-souls-updates/releases/tag/v0.14.0)
