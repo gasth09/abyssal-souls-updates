@@ -1,10 +1,17 @@
-# Abyssal Souls Launcher 1.4.0
+# Abyssal Souls Launcher 1.4.1
 
-**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.4.0/Abyssal-Souls-Setup.exe)**
+**[Baixar o instalador do Windows x64](https://github.com/gasth09/abyssal-souls-updates/releases/download/launcher-v1.4.1/Abyssal-Souls-Setup.exe)**
 
 Se você já instalou uma versão anterior do launcher, feche as janelas do launcher e abra o atalho novamente. A atualização é automática.
 
 ![Início](https://raw.githubusercontent.com/gasth09/abyssal-souls-updates/main/launcher/inicio.png)
+
+## Skin e nome de usuário
+
+- Em **Customizar → Skin**, digite o nome público de um jogador Java e clique em **Buscar skin**. Confira o resultado e clique em **Aplicar no Abyssal Souls**. Isso copia a aparência para o modpack e mantém sua identidade.
+- Na tela inicial, digite o nome de um perfil já cadastrado no **Prism** ou deixe em branco para usar o padrão. Nos outros launchers, selecione a conta no aplicativo correspondente.
+
+
 
 ## Primeira instalação
 
@@ -14,7 +21,7 @@ Se você já instalou uma versão anterior do launcher, feche as janelas do laun
 4. Na página inicial, clique em **Instalar** ou **Atualizar** se necessário. Depois clique em **Jogar**. Na primeira abertura, conclua a configuração e o login Microsoft pelo Prism com uma conta com acesso ao Minecraft Java.
 
 # Abyssal Souls 0.15.0
-> **Abyssal Performance** e **Launcher 1.4.0**
+> **Abyssal Performance** e **Launcher 1.4.1**
 
 ## __Customizar__
 Os acessórios do Simple Hats e do Weaver's chegaram ao launcher. Escolha entre **462 opções** para cabeça, tronco, pernas e pés. Pesquise por nome e salve até **três conjuntos**.
@@ -23,7 +30,7 @@ Os acessórios do Simple Hats e do Weaver's chegaram ao launcher. Escolha entre 
 - Abra **Customizar → Acessórios**, escolha as peças e clique em **Aplicar no Abyssal Souls**.
 - Mantenha cada item no inventário ou equipado. Se guardar uma peça no baú, o visual dela desaparece. Sua armadura e seus atributos continuam iguais.
 
-A prévia mostra a skin. Confira o conjunto dentro do jogo, sem comandos.
+A prévia mostra a skin e os acessórios selecionados. Arraste para girar o personagem.
 
 ## __Desempenho__
 - Quando o FPS cai por um período contínuo, o cliente reduz efeitos decorativos distantes. Eles voltam com a recuperação do FPS.
