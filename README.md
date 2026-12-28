@@ -27,7 +27,7 @@ A prévia mostra a skin. Confira o conjunto dentro do jogo, sem comandos.
 
 ## __Desempenho__
 - Quando o FPS cai por um período contínuo, o cliente reduz efeitos decorativos distantes. Eles voltam com a recuperação do FPS.
-- O servidor ajusta a distância de simulação entre **4 e 6 chunks** conforme a carga, com visão limitada a **12 chunks**. Máquinas distantes podem pausar fora da área simulada.
+- O servidor ajusta a distância de simulação entre **4 e 5 chunks** conforme a carga, com visão limitada a **12 chunks**. Máquinas distantes podem pausar fora da área simulada.
 - Adicionamos o [Noisium](https://modrinth.com/mod/noisium) para otimizar a geração de terreno.
 
 ## __Como atualizar__
